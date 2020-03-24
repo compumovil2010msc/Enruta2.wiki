@@ -42,7 +42,7 @@ La Herramienta Enruta2 ayuda a las empresas con los problemas logísticos, soluc
 2.Gestión documental del servicio en la plataforma.
 3.Gestión de Rutas.
 
-### **Métricas clave ***
+### Métricas clave
 
 * conectar la app con el área de negocio relacionada.
 
