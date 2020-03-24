@@ -51,7 +51,7 @@ La Herramienta Enruta2 ayuda a las empresas con los problemas logísticos, soluc
 Actividades:
 * Validación por un experto de ux.
 
-### **Propuesta de Valor **
+### Propuesta de Valor
 
 Capacidad de disminuir los tiempos de respuesta hacia los usuarios rurales.
 
