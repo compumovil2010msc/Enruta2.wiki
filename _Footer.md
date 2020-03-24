@@ -1,10 +1,10 @@
 # **Grupo: Appser**
 
-Integrantes
+## Integrantes
 
-Brigith Mena
-Jose Quintero
-Miguel Cortés
+### Brigith Mena
+### Jose Quintero
+### Miguel Cortés
 
 # **Proyecto: Enruta2**
 
