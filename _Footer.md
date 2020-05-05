@@ -118,8 +118,11 @@ Y Soporte de la app.
 ## **Casos de Uso:**
 ![CasosDeUso](https://user-images.githubusercontent.com/18366529/81120962-599ed500-8ef3-11ea-9a59-9e04277a620e.PNG)
 
-## **Casos de Uso:**
+## **Diagrama de clases:**
 ![Enruta2-DIAGRAMA-CLASES](https://user-images.githubusercontent.com/18366529/81121395-44767600-8ef4-11ea-9851-4597845790be.jpg)
+
+## **Modelo de datos:**
+![datos](https://user-images.githubusercontent.com/18366529/81121648-d9796f00-8ef4-11ea-8b52-f5bc16bb7e7f.jpeg)
 
 ## **Prototipo de la Aplicación:**
 
