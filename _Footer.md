@@ -116,6 +116,7 @@ Licenciamiento:
 Y Soporte de la app.
 
 ## **Casos de Uso:**
+![CasosDeUso](https://user-images.githubusercontent.com/18366529/81120962-599ed500-8ef3-11ea-9a59-9e04277a620e.PNG)
 
 ## **Prototipo de la Aplicación:**
 
